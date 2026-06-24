@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopify 新手建站实战教程</title>
+  <meta
+    name="description"
+    content="面向新手的 Shopify 独立站搭建教程网站，从选品、域名、主题、支付、物流到上线运营，提供完整路径、清单与实操步骤。"
+  >
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="hero" id="top">
+      <nav class="topbar">
+        <a class="brand" href="#top">
+          <span class="brand-mark">S</span>
+          <span class="brand-text">
+            <strong>Shopify 新手建站课</strong>
+            <small>从 0 到上线的完整路线图</small>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="guide-nav">
+          菜单
+        </button>
+        <div class="topbar-links">
+          <a href="#roadmap">学习路线</a>
+          <a href="#modules">教程模块</a>
+          <a href="#launch">上线清单</a>
+          <a href="#faq">常见问题</a>
+        </div>
+      </nav>
+
+      <section class="hero-panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Beginner-first Shopify Guide</p>
+          <h1>一套真正给新手看的 Shopify 独立站搭建教程网站</h1>
+          <p class="hero-text">
+            不假设你有技术背景，不默认你懂跨境电商术语。这个教程把 Shopify 建站拆成清晰阶段，
+            每一步都写明目标、操作、避坑点和完成标准，帮你从“完全不会”走到“能独立上线一个店铺”。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#roadmap">按路线开始学习</a>
+            <a class="button button-secondary" href="#launch">查看上线总清单</a>
+          </div>
+          <ul class="hero-stats">
+            <li>
+              <strong>12</strong>
+              <span>核心模块</span>
+            </li>
+            <li>
+              <strong>38</strong>
+              <span>实操任务</span>
+            </li>
+            <li>
+              <strong>1</strong>
+              <span>站点上线闭环</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-card">
+          <h2>适合谁</h2>
+          <ul class="check-list">
+            <li>第一次接触 Shopify，不知道从哪开始</li>
+            <li>会装主题，但不会配置支付、物流、政策页</li>
+            <li>担心上线后没人下单，不清楚基础运营怎么做</li>
+          </ul>
+          <div class="hero-note">
+            <p>学习建议</p>
+            <strong>按顺序学 1 次，再带着自己店铺实操第 2 次。</strong>
+          </div>
+        </aside>
+      </section>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar" id="guide-nav">
+        <div class="sidebar-card">
+          <p class="sidebar-title">教程导航</p>
+          <a href="#roadmap">01 学习路线</a>
+          <a href="#preparation">02 开站前准备</a>
+          <a href="#store-setup">03 店铺基础设置</a>
+          <a href="#products">04 产品与商品页</a>
+          <a href="#theme">05 主题与页面设计</a>
+          <a href="#trust">06 信任与转化配置</a>
+          <a href="#payments">07 支付、物流、税务</a>
+          <a href="#marketing">08 SEO 与营销基础</a>
+          <a href="#apps">09 必备应用与效率工具</a>
+          <a href="#analytics">10 数据分析与优化</a>
+          <a href="#launch">11 上线检查清单</a>
+          <a href="#faq">12 常见问题</a>
+        </div>
+
+        <div class="sidebar-card checklist-card">
+          <p class="sidebar-title">学习进度</p>
+          <label><input type="checkbox" data-progress> 完成选品和定位</label>
+          <label><input type="checkbox" data-progress> 完成店铺基础设置</label>
+          <label><input type="checkbox" data-progress> 完成商品页搭建</label>
+          <label><input type="checkbox" data-progress> 完成支付物流配置</label>
+          <label><input type="checkbox" data-progress> 完成上线前检查</label>
+          <div class="progress-meter" aria-hidden="true">
+            <span id="progress-bar"></span>
+          </div>
+          <p id="progress-text">当前完成度 0%</p>
+        </div>
+      </aside>
+
+      <div class="content">
+        <section class="section roadmap" id="roadmap">
+          <div class="section-heading">
+            <p class="section-kicker">Learning Path</p>
+            <h2>新手建站路线图</h2>
+            <p>
+              先理解“卖什么、卖给谁、为什么会有人买”，再处理 Shopify 后台配置，最后做上线和获客。
+              不建议一上来就反复换主题或装一堆应用。
+            </p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <span>阶段 1</span>
+              <h3>准备方向</h3>
+              <p>明确产品、目标客户、差异卖点、价格区间、发货方式。</p>
+            </article>
+            <article class="timeline-item">
+              <span>阶段 2</span>
+              <h3>搭建骨架</h3>
+              <p>注册店铺、绑定域名、设置后台、上传商品、配置主题和页面。</p>
+            </article>
+            <article class="timeline-item">
+              <span>阶段 3</span>
+              <h3>建立信任</h3>
+              <p>补齐政策页、联系方式、评价、FAQ、配送与退换货说明。</p>
+            </article>
+            <article class="timeline-item">
+              <span>阶段 4</span>
+              <h3>上线获客</h3>
+              <p>配置支付物流、SEO、邮件营销、数据追踪，准备正式投流或内容引流。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="modules">
+          <div class="section-heading">
+            <p class="section-kicker">Core Modules</p>
+            <h2>12 个核心教程模块</h2>
+            <p>每个模块都包含“目标、步骤、避坑提醒、完成标准”，方便你边学边做。</p>
+          </div>
+
+          <div class="module-grid">
+            <article class="module-card" id="preparation">
+              <div class="module-header">
+                <span class="module-index">01</span>
+                <h3>开站前准备</h3>
+              </div>
+              <p class="module-goal">目标：别急着开店，先把店铺方向定清楚。</p>
+              <ul>
+                <li>确定目标市场：美国、欧洲、东南亚，还是本地市场。</li>
+                <li>明确商品类型：单品站、类目站、品牌站。</li>
+                <li>梳理核心卖点：价格、设计、功能、材料、发货时效。</li>
+                <li>准备素材：产品图、视频、品牌名、Logo、文案、政策内容。</li>
+              </ul>
+              <div class="module-note">
+                <strong>避坑：</strong>不要在没有明确用户和产品逻辑时先买一堆插件。
+              </div>
+              <div class="module-done">完成标准：能用 3 句话说清楚“我卖什么、卖给谁、为什么值得买”。</div>
+            </article>
+
+            <article class="module-card" id="store-setup">
+              <div class="module-header">
+                <span class="module-index">02</span>
+                <h3>店铺基础设置</h3>
+              </div>
+              <p class="module-goal">目标：把 Shopify 后台最基础的店铺信息搭好。</p>
+              <ol>
+                <li>注册 Shopify 账号，创建店铺名称。</li>
+                <li>设置后台语言、时区、币种、单位。</li>
+                <li>完善 Store details：邮箱、电话、地址、账单信息。</li>
+                <li>绑定自定义域名，统一品牌邮箱。</li>
+              </ol>
+              <div class="module-note">
+                <strong>避坑：</strong>时区和币种一旦混乱，后面订单、报表和广告归因都容易出问题。
+              </div>
+              <div class="module-done">完成标准：店铺能正常访问，品牌名、域名、联系信息一致。</div>
+            </article>
+
+            <article class="module-card" id="products">
+              <div class="module-header">
+                <span class="module-index">03</span>
+                <h3>产品与商品页</h3>
+              </div>
+              <p class="module-goal">目标：学会做一个能卖货的商品详情页，而不是只会上传图片。</p>
+              <ul>
+                <li>商品标题：核心关键词 + 主要卖点。</li>
+                <li>商品图：首图清晰，场景图、细节图、对比图齐全。</li>
+                <li>价格策略：原价、现价、折扣、捆绑套餐。</li>
+                <li>描述结构：痛点、解决方案、材质参数、使用场景、发货说明。</li>
+                <li>变体设置：颜色、尺寸、套装，避免命名混乱。</li>
+              </ul>
+              <div class="module-note">
+                <strong>避坑：</strong>不要直接复制供应商原文，容易显得廉价，也不利于 SEO。
+              </div>
+              <div class="module-done">完成标准：至少有 1 个商品页能独立解释清楚产品价值与购买理由。</div>
+            </article>
+
+            <article class="module-card" id="theme">
+              <div class="module-header">
+                <span class="module-index">04</span>
+                <h3>主题与页面设计</h3>
+              </div>
+              <p class="module-goal">目标：用最少的设计成本，做出有品牌感的店铺页面。</p>
+              <ol>
+                <li>选择一款结构清晰的主题，优先考虑速度和移动端体验。</li>
+                <li>搭建首页：首屏卖点、爆款区、品牌信任区、用户评价区。</li>
+                <li>创建集合页：按用途、风格、场景或人群分类。</li>
+                <li>补齐基础页面：About、Contact、FAQ、Track Order。</li>
+              </ol>
+              <div class="module-note">
+                <strong>避坑：</strong>首页不是越长越高级，重点是让用户快速理解卖点并进入商品页。
+              </div>
+              <div class="module-done">完成标准：首页、集合页、商品页在手机上都能顺畅浏览和下单。</div>
+            </article>
+
+            <article class="module-card" id="trust">
+              <div class="module-header">
+                <span class="module-index">05</span>
+                <h3>信任与转化配置</h3>
+              </div>
+              <p class="module-goal">目标：解决“用户为什么敢在你这里买”。</p>
+              <ul>
+                <li>展示支付图标、配送时效、退换货承诺。</li>
+                <li>添加评价模块、FAQ、联系方式和品牌故事。</li>
+                <li>设置站内公告栏：折扣、包邮门槛、活动倒计时。</li>
+                <li>优化购物车和结账前提示，减少流失。</li>
+              </ul>
+              <div class="module-note">
+                <strong>避坑：</strong>信任感不是靠堆图标，而是让信息完整、统一、可信。
+              </div>
+              <div class="module-done">完成标准：新用户第一次进站，也能迅速找到政策和联系方式。</div>
+            </article>
+
+            <article class="module-card" id="payments">
+              <div class="module-header">
+                <span class="module-index">06</span>
+                <h3>支付、物流、税务</h3>
+              </div>
+              <p class="module-goal">目标：把真正影响成交和履约的核心配置做正确。</p>
+              <ol>
+                <li>支付：开通 Shopify Payments、PayPal 或第三方信用卡收款。</li>
+                <li>物流：设置运费模板、包邮门槛、发货国家和预计送达时间。</li>
+                <li>税务：根据销售地区理解是否需要收税与展示税费说明。</li>
+                <li>订单通知：检查订单确认、发货通知、退款通知邮件模板。</li>
+              </ol>
+              <div class="module-note">
+                <strong>避坑：</strong>物流时效写得过度乐观，会直接带来投诉和拒付风险。
+              </div>
+              <div class="module-done">完成标准：你能自己完整模拟一笔订单，从下单到发货通知逻辑都通顺。</div>
+            </article>
+
+            <article class="module-card" id="marketing">
+              <div class="module-header">
+                <span class="module-index">07</span>
+                <h3>SEO 与营销基础</h3>
+              </div>
+              <p class="module-goal">目标：让店铺不只是能看，还能被找到、能留资、能复购。</p>
+              <ul>
+                <li>设置页面标题、Meta 描述、URL handle。</li>
+                <li>为商品图补 alt 文本，提升搜索理解。</li>
+                <li>接入邮件订阅弹窗和欢迎邮件流程。</li>
+                <li>准备基础活动：首单折扣、包邮活动、加购优惠。</li>
+              </ul>
+              <div class="module-note">
+                <strong>避坑：</strong>不要把所有折扣都堆到首页，过度促销会稀释品牌感。
+              </div>
+              <div class="module-done">完成标准：每个重要页面都具备基础 SEO 信息，且至少有一个留资入口。</div>
+            </article>
+
+            <article class="module-card" id="apps">
+              <div class="module-header">
+                <span class="module-index">08</span>
+                <h3>必备应用与效率工具</h3>
+              </div>
+              <p class="module-goal">目标：知道什么时候该装 App，什么时候不该装。</p>
+              <ul>
+                <li>评价类：用于展示买家反馈和社会证明。</li>
+                <li>邮件类：用于弃单挽回、欢迎流程、活动通知。</li>
+                <li>SEO 类：用于检查标题、站点地图、索引问题。</li>
+                <li>客服类：用于收集询盘和售后问题。</li>
+              </ul>
+              <div class="module-note">
+                <strong>避坑：</strong>装 App 前先问自己：这个功能 Shopify 原生能不能完成。
+              </div>
+              <div class="module-done">完成标准：店铺安装的每个应用都有明确用途，不重复、不拖慢速度。</div>
+            </article>
+
+            <article class="module-card" id="analytics">
+              <div class="module-header">
+                <span class="module-index">09</span>
+                <h3>数据分析与优化</h3>
+              </div>
+              <p class="module-goal">目标：从“感觉不好”变成“知道哪里出问题”。</p>
+              <ol>
+                <li>接入 GA4、Meta Pixel、Google Search Console。</li>
+                <li>重点看 4 个指标：流量、加购率、结账率、转化率。</li>
+                <li>区分问题位置：没流量、没加购、没支付、没复购。</li>
+                <li>每周只做 1 到 2 个变量测试，避免同时改太多。</li>
+              </ol>
+              <div class="module-note">
+                <strong>避坑：</strong>没有足够流量时，不要过度解读转化率波动。
+              </div>
+              <div class="module-done">完成标准：你能根据报表判断优先优化页面、价格、流量还是信任信息。</div>
+            </article>
+
+            <article class="module-card" id="launch">
+              <div class="module-header">
+                <span class="module-index">10</span>
+                <h3>上线前总检查</h3>
+              </div>
+              <p class="module-goal">目标：避免“网站上线了，但一堆地方不能买”。</p>
+              <div class="launch-checks">
+                <label><input type="checkbox"> 域名已绑定并开启 SSL</label>
+                <label><input type="checkbox"> 首页按钮都能点到正确页面</label>
+                <label><input type="checkbox"> 商品价格、库存、变体无错误</label>
+                <label><input type="checkbox"> 购物车、结账、支付流程可用</label>
+                <label><input type="checkbox"> 联系页、政策页、FAQ 已发布</label>
+                <label><input type="checkbox"> 手机端浏览、结账体验已测试</label>
+              </div>
+              <div class="module-done">完成标准：至少完成 1 次完整下单自测，确认邮件和发货流程都正常。</div>
+            </article>
+
+            <article class="module-card">
+              <div class="module-header">
+                <span class="module-index">11</span>
+                <h3>新手运营起步</h3>
+              </div>
+              <p class="module-goal">目标：上线之后知道第一周该做什么，而不是盲目焦虑。</p>
+              <ul>
+                <li>发布 3 到 5 条品牌内容或产品内容。</li>
+                <li>准备首批广告素材或社媒种草素材。</li>
+                <li>观察最初流量来源和页面停留表现。</li>
+                <li>收集用户问题，反向优化 FAQ 和商品页。</li>
+              </ul>
+              <div class="module-note">
+                <strong>避坑：</strong>新手第一周不要频繁大改主题，优先修复最影响转化的问题。
+              </div>
+              <div class="module-done">完成标准：你知道“今天该发内容、看数据、改哪里”，而不是只盯着订单数。</div>
+            </article>
+
+            <article class="module-card">
+              <div class="module-header">
+                <span class="module-index">12</span>
+                <h3>资源与模板建议</h3>
+              </div>
+              <p class="module-goal">目标：给新手一个可直接复用的建站资料库框架。</p>
+              <ul>
+                <li>品牌素材包：Logo、配色、字体、店铺标语。</li>
+                <li>商品页模板：标题公式、卖点结构、FAQ 模板。</li>
+                <li>政策页模板：隐私政策、退款政策、配送政策。</li>
+                <li>运营表格：内容计划表、广告素材表、问题反馈表。</li>
+              </ul>
+              <div class="module-done">完成标准：把建站所需资料集中管理，后续扩品和改版都更高效。</div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section split-section">
+          <div class="section-heading">
+            <p class="section-kicker">Execution Notes</p>
+            <h2>新手最容易卡住的 4 个地方</h2>
+          </div>
+          <div class="split-grid">
+            <article class="insight-card">
+              <h3>不知道先做哪一步</h3>
+              <p>解决办法：先有最小可上线版本。优先级应该是商品、支付、物流、政策页，不是复杂装修。</p>
+            </article>
+            <article class="insight-card">
+              <h3>主题越改越乱</h3>
+              <p>解决办法：先画页面结构，再改视觉。首屏、爆款区、信任区、FAQ 已经足够构成新手首页。</p>
+            </article>
+            <article class="insight-card">
+              <h3>商品页不会写</h3>
+              <p>解决办法：按照“痛点-方案-证据-参数-保障-行动”六段式写法去搭。</p>
+            </article>
+            <article class="insight-card">
+              <h3>上线后没单就慌</h3>
+              <p>解决办法：先拆问题。没有流量就看引流，没有加购就看商品页，没有支付就看价格和信任信息。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section faq-section" id="faq">
+          <div class="section-heading">
+            <p class="section-kicker">FAQ</p>
+            <h2>新手常见问题</h2>
+          </div>
+
+          <div class="faq-list">
+            <details open>
+              <summary>Shopify 适合完全没有技术基础的人吗？</summary>
+              <p>适合。Shopify 的核心难点通常不在代码，而在商业判断、页面信息组织和上线细节。只要有清晰步骤，新手完全可以独立搭起第一版店铺。</p>
+            </details>
+            <details>
+              <summary>我应该先选主题还是先上传商品？</summary>
+              <p>建议先上传核心商品，再选主题。没有商品信息，主题很容易改成“空壳漂亮站”，最终还是要返工。</p>
+            </details>
+            <details>
+              <summary>独立站一定要先投广告吗？</summary>
+              <p>不一定。你可以先做自然内容、社媒引流、邮件收集和小规模测试。重点是先验证商品页和转化路径是否顺畅。</p>
+            </details>
+            <details>
+              <summary>一个新手店铺至少要准备哪些页面？</summary>
+              <p>首页、商品页、集合页、About、Contact、FAQ、Shipping Policy、Refund Policy、Privacy Policy，至少这些要齐。</p>
+            </details>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
