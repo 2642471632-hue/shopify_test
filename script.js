@@ -1,4 +1,4 @@
-const navToggle = document.querySelector(".nav-toggle");
+﻿const navToggle = document.querySelector(".nav-toggle");
 const topbarLinks = document.querySelector(".topbar-links");
 const progressInputs = document.querySelectorAll("[data-progress]");
 const progressBar = document.querySelector("#progress-bar");
@@ -12,7 +12,7 @@ if (navToggle && topbarLinks) {
 }
 
 function updateProgress() {
-  if (!progressBar || !progressText || !progressInputs.length) {
+  if (!progressBar || !progressText || progressInputs.length === 0) {
     return;
   }
 
