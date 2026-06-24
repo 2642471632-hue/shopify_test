@@ -1,0 +1,25 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f6f0e1"/>
+  <g opacity="0.35">
+    <path d="M0 42h1200M0 96h1200M0 150h1200M0 204h1200M0 258h1200M0 312h1200M0 366h1200M0 420h1200M0 474h1200M0 528h1200M0 582h1200" stroke="#cdbfa2" stroke-width="2"/>
+    <path d="M70 0v630M124 0v630M178 0v630M232 0v630M286 0v630M340 0v630M394 0v630M448 0v630M502 0v630M556 0v630M610 0v630M664 0v630M718 0v630M772 0v630M826 0v630M880 0v630M934 0v630M988 0v630M1042 0v630M1096 0v630" stroke="#e2d7bf" stroke-width="1"/>
+  </g>
+  <rect x="82" y="74" width="736" height="482" rx="32" fill="#fbf7ee" stroke="#3b3128" stroke-width="5"/>
+  <rect x="98" y="90" width="704" height="450" rx="28" fill="none" stroke="#8d7d67" stroke-dasharray="8 10" stroke-width="2"/>
+  <rect x="842" y="112" width="264" height="228" rx="22" fill="#fff3af" stroke="#3b3128" stroke-width="4" transform="rotate(2 842 112)"/>
+  <rect x="876" y="96" width="88" height="24" rx="8" fill="#ffffff" opacity="0.65" transform="rotate(-8 876 96)"/>
+  <text x="146" y="194" fill="#697255" font-size="28" font-family="Trebuchet MS, PingFang SC, Microsoft YaHei, sans-serif" letter-spacing="4">BEGINNER FRIENDLY SHOPIFY GUIDE</text>
+  <text x="146" y="286" fill="#24201b" font-size="68" font-weight="700" font-family="Georgia, Songti SC, serif">Shopify新手建站手册</text>
+  <text x="146" y="358" fill="#625746" font-size="28" font-family="Trebuchet MS, PingFang SC, Microsoft YaHei, sans-serif">从选品、建站、页面、支付、物流到上线运营，</text>
+  <text x="146" y="402" fill="#625746" font-size="28" font-family="Trebuchet MS, PingFang SC, Microsoft YaHei, sans-serif">一套真正给新手看的独立站搭建教程网站。</text>
+  <g transform="translate(146 452)">
+    <rect width="166" height="54" rx="27" fill="#f7d97c" stroke="#3b3128" stroke-width="3"/>
+    <text x="83" y="35" text-anchor="middle" fill="#24201b" font-size="24" font-weight="700" font-family="Trebuchet MS, PingFang SC, Microsoft YaHei, sans-serif">0基础也能学</text>
+  </g>
+  <g transform="translate(848 156) rotate(2)">
+    <text x="0" y="0" fill="#697255" font-size="24" font-family="Trebuchet MS, PingFang SC, Microsoft YaHei, sans-serif">适合谁</text>
+    <text x="0" y="50" fill="#24201b" font-size="30" font-family="Trebuchet MS, PingFang SC, Microsoft YaHei, sans-serif">• 第一次做 Shopify</text>
+    <text x="0" y="96" fill="#24201b" font-size="30" font-family="Trebuchet MS, PingFang SC, Microsoft YaHei, sans-serif">• 需要完整路径</text>
+    <text x="0" y="142" fill="#24201b" font-size="30" font-family="Trebuchet MS, PingFang SC, Microsoft YaHei, sans-serif">• 想快速分享教程</text>
+  </g>
+</svg>

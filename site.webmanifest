@@ -1,0 +1,16 @@
+﻿{
+  "name": "Shopify新手建站手册",
+  "short_name": "Shopify教程",
+  "description": "面向新手的 Shopify 独立站搭建教程网站。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f0e1",
+  "theme_color": "#f6f0e1",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
